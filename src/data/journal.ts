@@ -213,6 +213,14 @@ export const journalCategories: JournalCategory[] = [
           "结尾处，海水高峰消逝，他觉得他会死，开始时 “他觉得死也无憾”， 但当死亡真正逼近，他的肺气肿复发，他真实地感受到自己其实是世界上最不想死的那个人。他表面的强硬被彻底击碎，也许他可以接受死亡，但他不能接受被死亡夺走生命，这一次，他丧失了选择权，这是对“英雄主义幻觉”的否定和覆灭。在生命的最后时刻，在绝对公平面前，他重新变成了一个可怜巴巴的普通人。",
         ],
       },
+      {
+        slug: "boating-for-beginners",
+        title: "Boating for Beginners",
+        date: "",
+        cover: `${import.meta.env.BASE_URL}images/books/BoatingForBeginners.jpg`,
+        description: "Jeanette winterson",
+        body: [],
+      },
     ],
   },
   {

@@ -221,6 +221,22 @@ export const journalCategories: JournalCategory[] = [
         description: "Jeanette winterson",
         body: [],
       },
+      {
+        slug: "the-living-mountain",
+        title: "The Living Mountain",
+        date: "",
+        cover: `${import.meta.env.BASE_URL}images/books/TheLivingMountain.jpg`,
+        description: "Nan Shepherd",
+        body: [],
+      },
+      {
+        slug: "the-peregrine",
+        title: "The Peregrine",
+        date: "",
+        cover: `${import.meta.env.BASE_URL}images/books/The peregrine.jpg`,
+        description: "J.A.Baker",
+        body: [],
+      },
     ],
   },
   {
@@ -249,8 +265,8 @@ export const journalCategories: JournalCategory[] = [
   },
   {
     slug: "travel",
-    title: "Travel",
-    description: "World in my eyes, 世界紀行",
+    title: "世界紀行",
+    description: "World in my eyes",
     intro: "Places, photographs, and stories collected along the way.",
     entries: [
       {

@@ -237,6 +237,14 @@ export const journalCategories: JournalCategory[] = [
         description: "J.A.Baker",
         body: [],
       },
+      {
+        slug: "on-china",
+        title: "On China",
+        date: "",
+        cover: `${import.meta.env.BASE_URL}images/books/OnChina.jpg`,
+        description: "Henry Kissinger",
+        body: [],
+      },
     ],
   },
   {
